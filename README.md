@@ -25,6 +25,13 @@
 - [源码](https://github.com/matcha-ice-cream/campus-agent) · [Releases](https://github.com/matcha-ice-cream/campus-agent/releases/latest)
 - 原线上演示服务已于 2026-11-07 下线；可按仓库 README 用 Docker 启动后端和网页版，Android 内测包需自行配置后端地址后重新打包。
 
+**去中心化社交网络情绪研究 — Mastodon 公共时间线**  
+2025.03 · 研究项目（指导教师：史苇杭）
+
+- 采集 mastodon.social 公共时间线 20,000 条帖子，完成 HTML 清洗、TextBlob 情绪分类、时段统计和可视化。
+- 原始报告与归档数据复核均已保留：样本 99.45% 集中在 morning（UTC），时段差异只能作为探索性结果。
+- [代码与研究报告](https://github.com/matcha-ice-cream/mastodon-sentiment-time)
+
 **田蜜速递员 — 自动化果树授粉无人机**  
 2025.05 – 2025.11 · 团队项目，主导视觉模型
 
