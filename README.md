@@ -18,7 +18,7 @@
 ## 项目
 
 **ZZUN-Agent — 校园信息问答 Agent**  
-2026.06 – 至今 · 个人项目（代码由 DeepSeek 生成；运行时模型：智谱 GLM-4-flash）
+2026.06 – 至今 · 个人项目（AI 辅助实现；运行时模型：智谱 GLM-4-Flash）
 
 - 我负责需求、方案、测试和迭代；项目通过 RAG + ReAct 检索校园知识并调用工具，回答附带来源。
 - 后端使用 FastAPI，提供网页聊天入口和 Docker Compose 自部署方式；另有 Android 内测版。
